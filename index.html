@@ -1,0 +1,68 @@
+<a href="notes.html">Notes</a>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>StudyZone - Learn Easily</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1 class="logo">StudyZone</h1>
+    <button id="menuBtn" aria-label="Open menu">☰</button>
+    <nav id="menu">
+      <a href="#home">Home</a>
+      <a href="#courses">Courses</a>
+      <a href="#quiz">Quiz</a>
+      <a href="#about">About</a>
+      <button id="themeBtn">Dark Mode</button>
+    </nav>
+  </header>
+
+  <section id="home" class="hero">
+    <h2>Learn Something New Every Day</h2>
+    <p>Free and simple lessons for beginners.</p>
+    <a href="#courses" class="btn">Start Learning</a>
+  </section>
+
+  <section id="courses">
+    <h2>Our Courses</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>HTML</h3>
+        <p>HTML gives structure to a web page: headings, text, images and links.</p>
+      </div>
+      <div class="card">
+        <h3>CSS</h3>
+        <p>CSS adds style: colours, fonts, spacing and layout.</p>
+      </div>
+      <div class="card">
+        <h3>JavaScript</h3>
+        <p>JavaScript makes a page interactive: clicks, quizzes and more.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="quiz">
+    <h2>Quick Quiz</h2>
+    <p>Which language is used to style a web page?</p>
+    <button class="option" data-correct="false">HTML</button>
+    <button class="option" data-correct="true">CSS</button>
+    <button class="option" data-correct="false">Python</button>
+    <p id="result"></p>
+  </section>
+
+  <section id="about">
+    <h2>About Us</h2>
+    <p>StudyZone is a small learning website made by a student, for students.</p>
+  </section>
+
+  <footer>
+    <p>© 2026 StudyZone</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
